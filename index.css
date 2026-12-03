@@ -1,0 +1,157 @@
+body {
+    margin: 0 auto;
+    max-width: 600px;
+    font-family: "Smythe", system-ui;
+}
+
+header {
+    background-image: url('images/banner.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    padding: 40px 46px;
+}
+
+h1, h2, h3, p {
+    font-weight: 400;
+    margin: 0;
+}
+
+header h2 {
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+section {
+    margin: 50px 46px 0 46px;
+}
+
+.container {
+    border-bottom: 1px solid #D2D2D2;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+    margin-top: 30px;
+}
+
+.content {
+    display: flex;
+    gap: 20px;
+}
+
+.product-add {
+    border: 1px solid #DEDEDE;
+    background-color: white;
+    border-radius: 100%;
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    font-weight: lighter;
+    cursor: pointer;
+}
+
+.ingredient {
+    margin: 5px 0 10px 0;
+    color: #8B8B8B;
+}
+
+.section-order {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.order {
+    text-align: center;
+}
+
+.items {
+    margin-top: 30px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.yes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.yes button {
+    color: #BBBBBB;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.yes button:hover {
+    color: red;
+}
+
+.total {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #393333;
+    display: flex;
+    justify-content: space-between;
+}
+
+.complete {
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0 15px 0;
+    border: none;
+    background-color: #16DB99;
+    color: white;
+    cursor: pointer;
+}
+
+.modal {
+    margin: 0;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 508px;
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: white;
+    box-shadow: 0 0 0 100vmax rgba(0, 0, 0, 0.5);
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+form input {
+    padding: 15px;
+    border: 1px solid #757575;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 15px;
+    border: none;
+    background-color: #16DB99;
+    color: white;
+    cursor: pointer;
+}
+
+.thanks {
+    margin: 30px 46px;
+    text-align: center;
+    padding: 30px;
+    background-color: #ECFDF5;
+    color: #065F46;
+}
