@@ -4,7 +4,7 @@ A small mobile restaurant menu that lets users add dishes to an order, remove th
 
 Solo project from the [Scrimba Fullstack Developer Path](https://scrimba.com/fullstack-path-c0fullstack) (*JavaScript Fundamentals* module), built from a Figma design provided by Scrimba.
 
-**🌐 Live demo:** [Hushy's Diner]((https://scrimorderingapp.netlify.app))
+**🌐 Live demo:** [Hushy's Diner]([Live](https://scrimorderingapp.netlify.app))
 
 ![Screenshot of Hushy's Diner](./images/screenshot.png)
 
